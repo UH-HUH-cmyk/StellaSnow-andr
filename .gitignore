@@ -1,0 +1,17 @@
+.gradle/
+build/
+app/build/
+local.properties
+.idea/
+*.iml
+.DS_Store
+build-termux/
+*.keystore
+*.jks
+*.p12
+*.pfx
+*.log
+*.hprof
+captures/
+.externalNativeBuild/
+.cxx/

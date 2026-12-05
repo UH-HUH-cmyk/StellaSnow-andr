@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Stella Snow</string>
+    <string name="xposed_description">锁屏与主屏飘落雪花或自定义图片，可调大小、速度、密度、风向与透明度。</string>
+</resources>
